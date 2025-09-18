@@ -1,0 +1,22 @@
+function comparar() {
+  const nome1 = document.getElementById('nome1').value;
+  const img1 = document.getElementById('img1').value;
+  const specs1 = document.getElementById('specs1').value.split(',');
+
+  const nome2 = document.getElementById('nome2').value;
+  const img2 = document.getElementById('img2').value;
+  const specs2 = document.getElementById('specs2').value.split(',');
+
+  const card = (nome, img, specs) => `
+    <div class="card">
+      <img src="${img}" alt="${nome}">
+      <h3>${nome}</h3>
+      <ul>
+        ${specs.map(s => `<li>${s.trim()}</li>`).join('')}
+      </ul>
+    </div>
+  `;
+
+  document.getElementById('resultado').innerHTML =
+    card(nome1, img1, specs1) + card(nome2, img2, specs2);
+}

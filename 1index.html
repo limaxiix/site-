@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Comparador de Celulares</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Comparador de Celulares</h1>
+
+  <div class="formulario">
+    <input type="text" id="nome1" placeholder="Nome do celular 1">
+    <input type="text" id="img1" placeholder="URL ou caminho da imagem (ex: img/exemplo1.jpg)">
+    <textarea id="specs1" placeholder="Especificações (separe por vírgula)"></textarea>
+
+    <input type="text" id="nome2" placeholder="Nome do celular 2">
+    <input type="text" id="img2" placeholder="URL ou caminho da imagem (ex: img/exemplo2.jpg)">
+    <textarea id="specs2" placeholder="Especificações (separe por vírgula)"></textarea>
+
+    <button onclick="comparar()">Comparar</button>
+  </div>
+
+  <div class="comparacao" id="resultado"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
